@@ -1,13 +1,45 @@
 armor:
-  chestplate: IRON_CHESTPLATE, 1, prot:1
-  leggings: IRON_LEGGINGS, 1, prot:1
-  boots: IRON_BOOTS, 1, prot:1
+  chestplate:
+    type: minecraft:iron_chestplate
+    amount: 1
+    enchants:
+      minecraft:protection: 1
+  leggings:
+    type: minecraft:iron_leggings
+    amount: 1
+    enchants:
+      minecraft:protection: 1
+  boots:
+    type: minecraft:iron_boots
+    amount: 1
+    enchants:
+      minecraft:protection: 1
 tools:
-  '1': BOW, 1, power:2, arrowkb:1, inf:1
-  '2': ARROW, 1
-  '3': IRON_SWORD, 1, sharp:2
-  '4': GOLDEN_APPLE, 2
-  '5': SLIME_BALL, 3
-essentialsKit: ''
+  1:
+    type: minecraft:bow
+    amount: 1
+    enchants:
+      minecraft:power: 2
+      minecraft:punch: 1
+      minecraft:infinity: 1
+  2:
+    type: minecraft:arrow
+    amount: 1
+  3:
+    type: minecraft:iron_sword
+    amount: 1
+    enchants:
+      minecraft:sharpness: 2
+  4:
+    type: minecraft:golden_apple
+    amount: 2
+  5:
+    type: minecraft:slime_ball
+    amount: 3
 useHelmet: true
-icon: BOW, 1
+iconType: minecraft:bow
+title: "{'text':'Archer','color':'yellow'}"
+description:
+  - "{'text':'A ranged class that uses a bow and arrow to attack enemies from afar.','color':'white'}"
+helmetEnchants:
+  minecraft:protection: 4

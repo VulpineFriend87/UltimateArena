@@ -1,0 +1,41 @@
+armor:
+  chestplate:
+    type: minecraft:iron_chestplate
+    amount: 1
+    enchantments:
+      minecraft:protection: 1
+  leggings:
+    type: minecraft:iron_leggings
+    amount: 1
+    enchantments:
+      minecraft:protection: 1
+  boots:
+    type: minecraft:iron_boots
+    amount: 1
+    enchantments:
+      minecraft:protection: 1
+tools:
+  1:
+    type: minecraft:bow
+    amount: 1
+    enchantments:
+      minecraft:power: 2
+      minecraft:arrow_knockback: 1
+      minecraft:infinity: 1
+  2:
+    type: minecraft:arrow
+    amount: 1
+  3:
+    type: minecraft:iron_sword
+    amount: 1
+    enchantments:
+      minecraft:sharpness: 2
+  4:
+    type: minecraft:golden_apple
+    amount: 2
+  5:
+    type: minecraft:slime_ball
+    amount: 3
+useHelmet: true
+icon:
+  type: minecraft:bow
